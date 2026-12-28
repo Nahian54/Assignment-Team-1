@@ -1,0 +1,1 @@
+Member 2 (Aditya): Updated the Smart Home temperature limit to 24 C.
