@@ -1,0 +1,1 @@
+Member 5 : Updated Mars Rover Camera Resolution from 720p to 1080p
