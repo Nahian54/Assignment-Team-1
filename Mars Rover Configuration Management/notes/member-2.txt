@@ -1,1 +1,0 @@
-Member 2 (Aditya): Updated the Mars Rover maximum speed to 8 km/h.
