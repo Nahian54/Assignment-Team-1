@@ -5,5 +5,5 @@ Security Mode: Enabled
 Fan Speed: 2
 Door Lock: Manual
 Camera Resolution: 720p
-Motion Detection: Disabled
+Motion Detection: Enabled
 Notification Mode: Local
