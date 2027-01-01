@@ -1,0 +1,1 @@
+Member 2 (Aditya): Updated the drone maximum altitude to 50 m.
