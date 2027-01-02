@@ -1,9 +1,9 @@
 Project: Smart Home
 Temperature Limit: 28 C
 Light Mode: Manual
-Security Mode: Disabled
+Security Mode: Enabled
 Fan Speed: 2
 Door Lock: Manual
 Camera Resolution: 720p
-Motion Detection: Disabled
+Motion Detection: Enabled
 Notification Mode: Local
